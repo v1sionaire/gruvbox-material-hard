@@ -1,0 +1,295 @@
+/* Gruvbox Dark Hard Theme */
+
+:root {
+    --dark0-hard-x: 29, 32, 33;
+    --dark0-hard: rgb(var(--dark0-hard-x));
+    --dark0-x: 40, 40, 40;
+    --dark0: rgb(var(--dark0-x));
+    --dark0-soft-x: 50, 48, 47;
+    --dark0-soft: rgb(var(--dark0-soft-x));
+    --dark1-x: 60, 56, 54;
+    --dark1: rgb(var(--dark1-x));
+    --dark2-x: 80, 73, 69;
+    --dark2: rgb(var(--dark2-x));
+    --dark3-x: 102, 92, 84;
+    --dark3: rgb(var(--dark3-x));
+    --gray-x: 146, 131, 116;
+    --gray: rgb(var(--gray-x));
+    --light2-x: 213, 196, 161;
+    --light2: rgb(var(--light2-x));
+    --light4-x: 168, 153, 132;
+    --light4: rgb(var(--light4-x));
+    --light-text-x: 235, 219, 178;
+    --light-text: rgb(var(--light-text-x));
+
+/* @settings
+name: Gruvbox Dark Hard Color Overrides
+id: gruvbox-dark-hard-theme-override
+settings:
+  - id: section-dark
+    title: Dark Base Colors
+    type: heading
+    level: 2
+    collapsed: false
+
+  - id: dark0-hard
+    title: Dark 0 Hard
+    type: variable-color
+    format: rgb
+    default: '#1d2021'
+    alt-format:
+    - id: dark0-hard-x
+      format: hex
+
+  - id: dark0
+    title: Dark 0
+    type: variable-color
+    format: rgb
+    default: '#282828'
+    alt-format:
+    - id: dark0-x
+      format: hex
+
+  - id: dark0-soft
+    title: Dark 0 Soft
+    type: variable-color
+    format: rgb
+    default: '#32302f'
+    alt-format:
+    - id: dark0-soft-x
+      format: hex
+
+  - id: dark1
+    title: Dark 1
+    type: variable-color
+    format: rgb
+    default: '#3c3836'
+    alt-format:
+    - id: dark1-x
+      format: hex
+
+  - id: dark2
+    title: Dark 2
+    type: variable-color
+    format: rgb
+    default: '#504945'
+    alt-format:
+    - id: dark2-x
+      format: hex
+
+  - id: dark3
+    title: Dark 3
+    type: variable-color
+    format: rgb
+    default: '#665c54'
+    alt-format:
+    - id: dark3-x
+      format: hex
+*/
+}
+
+body.theme-dark {
+    /* Backgrounds */
+    --background-primary: var(--dark0);
+    --background-primary-alt: var(--dark0-soft);
+    --background-secondary: var(--dark0-hard);
+    --background-secondary-alt: var(--dark1);
+    --background-accent: var(--dark0-soft);
+
+    /* Borders, Hover, and Selections */
+    --background-modifier-border: var(--dark1);
+    --background-modifier-border-hover: var(--dark2);
+    --background-modifier-border-focus: var(--dark3);
+    --background-modifier-hover: rgba(var(--dark2-x), 0.5);
+    --background-modifier-active-hover: var(--dark3);
+    --text-selection: var(--dark3);
+    --cursor-line-background: rgba(var(--dark2-x), 0.4);
+
+    /* Text */
+    --text-normal: var(--light-text);
+    --text-muted: var(--light4);
+    --text-faint: var(--gray);
+    --caret-color: var(--light-text);
+
+    /* Primary Accent / Links / Highlights */
+    --interactive-accent: #fabd2f;
+    --interactive-accent-hover: #d79921;
+    --text-accent: #fabd2f;
+    --text-accent-hover: #d79921;
+
+    /* Base & Bright Colors */
+    --color-red: #fb4934;
+    /* Destructive / Errors */
+    --color-green: #b8bb26;
+    /* Success */
+    --color-blue: #83a598;
+    /* Info */
+    --color-cyan: #8ec07c;
+    /* Info */
+    --color-purple: #d3869b;
+    /* Secondary Accent */
+    --color-yellow: #fabd2f;
+    /* Primary Accent */
+    --color-orange: #fe8019;
+    --color-pink: #d3869b;
+
+    /* Headings */
+    --h1-color: var(--color-red);
+    --h2-color: var(--color-yellow);
+    --h3-color: var(--color-green);
+    --h4-color: var(--color-cyan);
+    --h5-color: var(--color-blue);
+    --h6-color: var(--color-purple);
+
+    /* Highlights */
+    --text-highlight-bg: #d79921;
+    --text-highlight-fg: var(--dark0-hard);
+    --flashing-background: rgba(251, 73, 52, 0.3);
+    /* #fb4934 */
+
+    /* Inline Formatting */
+    --bold-color: var(--color-yellow);
+    --italic-color: var(--color-yellow);
+    --inline-title-color: var(--color-yellow);
+
+    /* Tags */
+    --tag-color: var(--color-cyan);
+    --tag-background: var(--dark1);
+    --tag-background-hover: var(--dark2);
+
+    /* Code */
+    --code-normal: var(--color-blue);
+    --code-background: var(--dark0);
+
+    /* Checkboxes */
+    --checkbox-color: var(--color-green);
+    --checkbox-color-hover: var(--color-green);
+    --checkbox-border-color: var(--gray);
+    --checkbox-border-color-hover: var(--light4);
+    --checklist-done-color: var(--text-muted);
+
+    /* Tables */
+    --table-header-background: rgba(var(--dark0-x), 0.5);
+    --table-header-background-hover: var(--dark1);
+    --table-row-even-background: rgba(var(--dark1-x), 0.2);
+    --table-row-odd-background: rgba(var(--dark1-x), 0.4);
+    --table-row-background-hover: var(--dark2);
+
+    /* UI Elements */
+    --titlebar-text-color-focused: var(--color-red);
+    --icon-color-hover: var(--color-red);
+    --icon-color-focused: var(--color-blue);
+    --nav-item-color-hover: var(--color-red);
+    --nav-item-color-active: var(--color-cyan);
+    --nav-file-tag: rgba(250, 189, 47, 0.9);
+
+    /* Graph View */
+    --graph-line: var(--dark2);
+    --graph-node: var(--light4);
+    --graph-node-tag: var(--color-red);
+    --graph-node-attachment: var(--color-green);
+
+    /* Canvas / Mermaid */
+    --mermaid-note: var(--color-blue);
+    --mermaid-actor: var(--dark2);
+    --mermaid-loopline: var(--color-blue);
+
+    /* Tabs */
+    --tab-text-color-focused-active: var(--color-yellow);
+    --tab-text-color-focused-active-current: var(--color-red);
+}
+
+body {
+    --link-decoration: none;
+    --link-decoration-hover: none;
+    --link-external-decoration: none;
+    --link-external-decoration-hover: none;
+    --tag-decoration: none;
+    --tag-decoration-hover: underline;
+    --tag-padding-x: .5em;
+    --tag-padding-y: .2em;
+    --tag-radius: .5em;
+    --tab-font-weight: 600;
+    --bold-weight: 600;
+    --checkbox-radius: 0;
+    --embed-border-left: 6px double var(--interactive-accent);
+}
+
+/* Base table styles based on old.css */
+table {
+    border: 1px solid var(--background-modifier-border) !important;
+    border-collapse: collapse;
+}
+
+thead {
+    border-bottom: 2px solid var(--background-modifier-border-hover) !important;
+}
+
+th {
+    font-weight: 600 !important;
+    border: 1px solid var(--background-modifier-border) !important;
+}
+
+td {
+    border-left: 1px solid var(--background-modifier-border) !important;
+    border-right: 1px solid var(--background-modifier-border) !important;
+    border-bottom: 1px solid var(--background-modifier-border) !important;
+}
+
+.markdown-rendered tbody tr:nth-child(even) {
+    background-color: var(--table-row-even-background) !important;
+}
+
+.markdown-rendered tbody tr:nth-child(odd) {
+    background-color: var(--table-row-odd-background) !important;
+}
+
+.markdown-rendered tbody tr:nth-child(even):hover,
+.markdown-rendered tbody tr:nth-child(odd):hover {
+    background-color: var(--table-row-background-hover) !important;
+}
+
+/* Custom Highlight */
+.markdown-rendered mark {
+    background-color: var(--text-highlight-bg) !important;
+    color: var(--text-highlight-fg) !important;
+}
+
+.markdown-rendered mark a {
+    color: var(--color-red) !important;
+    font-weight: 600;
+}
+
+.search-result-file-matched-text {
+    color: var(--text-highlight-fg) !important;
+}
+
+/* Tags formatting */
+.cm-hashtag-begin:hover,
+.cm-hashtag-end:hover {
+    color: var(--text-accent);
+    text-decoration: underline;
+}
+
+/* Checkboxes */
+input[type=checkbox] {
+    border: 1px solid var(--checkbox-border-color);
+}
+
+input[type=checkbox]:checked {
+    background-color: var(--checkbox-color);
+    box-shadow: inset 0 0 0 2px var(--background-primary);
+}
+
+input[type=checkbox]:checked:after {
+    display: none;
+}
+
+/* Editor adjustments */
+.cm-active {
+    background-color: var(--cursor-line-background) !important;
+}
+
+.is-flashing {
+    background-color: var(--flashing-background) !important;
+}

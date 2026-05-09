@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "version": "1.0",
+  "name": "Gruvbox Material Dark",
+  "description": "A custom Gruvbox Material Dark theme for Google Chrome",
+  "theme": {
+    "colors": {
+      "frame": [29, 32, 33],
+      "frame_inactive": [40, 40, 40],
+      "toolbar": [50, 48, 47],
+      "background_tab": [29, 32, 33],
+      "background_tab_inactive": [29, 32, 33],
+      "background_tab_hover": [60, 56, 54],
+      "tab_text": [235, 219, 178],
+      "tab_background_text": [168, 153, 132],
+      "bookmark_text": [212, 190, 152],
+      "ntp_background": [40, 40, 40],
+      "ntp_text": [212, 190, 152],
+      "ntp_link": [231, 138, 78],
+      "omnibox_background": [29, 32, 33],
+      "omnibox_text": [235, 219, 178],
+      "button_background": [0, 0, 0, 0],
+      "toolbar_button_icon": [235, 219, 178],
+      "toolbar_text": [235, 219, 178]
+    }
+  }
+}
