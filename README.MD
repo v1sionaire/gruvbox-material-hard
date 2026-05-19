@@ -5,6 +5,7 @@ A compact Gruvbox Material hard theme collection for everyday desktop setup piec
 - Google Chrome theme
 - Obsidian CSS theme
 - Windows Terminal color scheme
+- iTerm2 color presets
 - oh-my-zsh prompt theme
 - Minimal Gruvbox-style wallpapers
 
@@ -22,6 +23,10 @@ obsidian-theme/
 
 windows-terminal/
   config.json            Windows Terminal scheme object
+
+iterm2/
+  *.itermcolors          iTerm2 color presets
+  README.md              iTerm2 import notes
 
 zsh/
   .zshrc                 Example oh-my-zsh config using the theme
@@ -81,6 +86,16 @@ Example profile setting:
 ```json
 "colorScheme": "Gruvbox Dark Hard"
 ```
+
+## iTerm2
+
+1. Open iTerm2 settings.
+2. Go to **Profiles -> Colors**.
+3. Open **Color Presets... -> Import...**.
+4. Select one of the files in [iterm2](iterm2).
+5. Choose the imported preset from **Color Presets...**.
+
+The folder includes a material-hard preset based on this README's palette and a dark-hard preset that mirrors the Windows Terminal ANSI mapping.
 
 ## oh-my-zsh
 
